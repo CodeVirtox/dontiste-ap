@@ -1,0 +1,17 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+@source '../../../../app/Filament/**/*.php';
+@source '../../../../resources/views/filament/**/*.blade.php';
+
+/* Global input clarity override for admin forms */
+.fi-input-wrp {
+    @apply ring-gray-300 dark:ring-white/25 bg-white dark:bg-white/5;
+}
+
+.fi-input-wrp:not(.fi-disabled):not(:has(.fi-ac-action:focus)) {
+    @apply focus-within:ring-primary-500 focus-within:ring-2;
+}
+
+.fi-input-wrp.fi-invalid {
+    @apply ring-danger-500;
+}

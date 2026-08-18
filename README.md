@@ -1,59 +1,150 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🦷 DontiClinic - Dental Clinic Management ERP & Patient Portal
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img src="https://img.shields.io/badge/Laravel-12.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 12" />
+  <img src="https://img.shields.io/badge/Filament-4.0-E0A82E?style=for-the-badge&logo=filament&logoColor=white" alt="Filament 4" />
+  <img src="https://img.shields.io/badge/Livewire-3.x-FB70A9?style=for-the-badge&logo=livewire&logoColor=white" alt="Livewire 3" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4.0-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS 4" />
+  <img src="https://img.shields.io/badge/MySQL-Supported-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
-## About Laravel
+**DontiClinic** est une solution web complète de gestion pour cabinets dentaires (ERP Dentiste) combinant un **site vitrine moderne avec prise de rendez-vous en ligne** et un **tableau de bord administratif puissant (Filament v4)** pour les praticiens et leurs assistants.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## 📌 Fonctionnalités Principales (Features)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### 🌐 1. Site Public & Portail Patients
+- **Prise de Rendez-vous en Ligne** : Formulaire interactif avec sélection de service, date, heure et gestion de l'urgence.
+- **Catalogue des Soins & Services** : Présentation détaillée des prestations dentaires et tarifs.
+- **Galerie Avant / Après (Smile Makeover)** : Visualisation des résultats de soins esthétiques.
+- **Avis & Témoignages Patients** : Système de soumission d'avis avec modération préalable.
+- **Blog Dentaire** : Articles et conseils d'hygiène bucco-dentaire optimisés pour le référencement (SEO).
+- **Formulaire de Contact Rapide & WhatsApp** : Prise de contact directe et intégration WhatsApp.
+- **Support Multilingue** : Bascule fluide entre Français, Arabe (العربية) et Anglais (`/locale/{lang}`).
 
-## Learning Laravel
+### 🩺 2. Tableau de Bord Médical & ERP (Filament Admin)
+- **Gestion des Rendez-vous & Calendrier** : Vue d'ensemble, filtrage par statut (*En attente, Confirmé, Arrivé, Complété, Annulé*).
+- **Dossiers Patients (Patients Management)** : Fiche patient complète, historique des consultations et paiements.
+- **Gestion Financière** :
+  - Facturation (création d'invoices avec impression et export).
+  - Suivi des dépenses de la clinique (fournitures médicales, charges).
+  - Graphiques comparatifs des revenus vs dépenses en temps réel.
+- **Horaires de Travail & Disponibilités** : Configuration des plages horaires d'ouverture et blocage des indisponibilités du médecin.
+- **Gestion des Rôles & Permissions (Spatie)** :
+  - **Doctor (Admin)** : Accès complet (patients, finances, rapports, paramètres).
+  - **Assistant** : Accès opérationnel dédié à l'accueil et la prise de rendez-vous.
+- **Paramètres de la Clinique** : Personnalisation du nom, logo, adresse, réseaux sociaux et notifications WhatsApp/Email.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+---
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 🛠️ Stack Technologique (Tech Stack)
 
-## Laravel Sponsors
+| Composant | Technologie |
+| :--- | :--- |
+| **Backend Framework** | **Laravel 12** (PHP 8.2+) |
+| **Admin Panel** | **Filament v4** (TALL Stack) |
+| **Composants Dynamiques** | **Livewire 3** |
+| **Styling & UI** | **Tailwind CSS v4** + Heroicons |
+| **Build Tool** | **Vite** |
+| **Base de Données** | **MySQL / MariaDB** (ou SQLite) |
+| **Gestion des Rôles** | **Spatie Laravel Permission** |
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+---
 
-### Premium Partners
+## 🚀 Guide d'Installation Locale (Step-by-Step Setup)
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+### 📋 Prérequis
+- **PHP** : `>= 8.2` (avec extensions `pdo_mysql`, `pdo_sqlite`, `mbstring`, `openssl`, `curl`)
+- **Composer** : `>= 2.x`
+- **Node.js & npm** : Node `>= 18.x`
+- **Serveur MySQL** (ex: XAMPP, WampServer, Laragon)
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 1. Cloner le projet
+```bash
+git clone https://github.com/CodeVirtox/dontiste-ap.git
+cd dontiste-ap
+```
 
-## Code of Conduct
+### 2. Installer les dépendances PHP
+```bash
+composer install
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### 3. Configurer l'environnement (`.env`)
+Copiez le fichier d'exemple `.env.example` vers `.env` :
+```bash
+cp .env.example .env
+```
 
-## Security Vulnerabilities
+Ouvrez `.env` et vérifiez la configuration de la base de données (ex: MySQL avec XAMPP) :
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=donticlinic
+DB_USERNAME=root
+DB_PASSWORD=
+```
+> 💡 *Assurez-vous d'avoir créé la base de données `donticlinic` dans phpMyAdmin.*
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### 4. Générer la clé d'application & lancer les Migrations
+Générez la clé et initialisez les tables avec les données de démonstration :
+```bash
+php artisan key:generate
+php artisan migrate:fresh --seed
+```
 
-## License
+### 5. Installer les dépendances Frontend & Compiler
+```bash
+npm install
+npm run build
+```
+*(Pour le développement avec rechargement à chaud : `npm run dev`)*
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### 6. Lancer le serveur local
+```bash
+php artisan serve
+```
+
+---
+
+## 🌐 Accès aux Interfaces
+
+| Interface | URL |
+| :--- | :--- |
+| **Site Vitrine & Réservations** | [http://127.0.0.1:8000](http://127.0.0.1:8000) |
+| **Espace Administration (Filament)** | [http://127.0.0.1:8000/admin](http://127.0.0.1:8000/admin) |
+
+---
+
+## 🔐 Identifiants de Démonstration (Demo Accounts)
+
+Les comptes suivants sont créés automatiquement via les Seeders :
+
+| Rôle | Email | Mot de passe | Permissions |
+| :--- | :--- | :--- | :--- |
+| **Doctor / Admin** | `doctor@clinic.test` | `password` | Accès complet (Admin + Finances + Analytics + Paramètres) |
+| **Assistant** | `assistant@clinic.test` | `password` | Gestion des rendez-vous et réception patients |
+
+---
+
+## 📦 Commandes Utiles (Artisan Commands)
+
+```bash
+# Vider les caches
+php artisan optimize:clear
+
+# Mettre à niveau les assets Filament
+php artisan filament:upgrade
+
+# Réinitialiser la base de données avec les données de démo
+php artisan migrate:fresh --seed
+```
+
+---
+
+## 📄 Licence
+Ce projet est sous licence [MIT](LICENSE).
